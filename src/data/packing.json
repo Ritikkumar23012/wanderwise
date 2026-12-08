@@ -1,0 +1,94 @@
+{
+  "base": [
+    {
+      "category": "Documents",
+      "items": [
+        "Government photo ID",
+        "Flight / train tickets",
+        "Hotel confirmations",
+        "Travel insurance copy",
+        "Emergency contacts card"
+      ]
+    },
+    {
+      "category": "Clothing",
+      "items": ["Underwear and socks", "Sleepwear", "One smart-casual outfit", "Light jacket"]
+    },
+    {
+      "category": "Toiletries",
+      "items": [
+        "Toothbrush and toothpaste",
+        "Sunscreen SPF 50",
+        "Moisturiser and lip balm",
+        "Hand sanitiser",
+        "Basic medicines"
+      ]
+    },
+    {
+      "category": "Electronics",
+      "items": ["Phone and charger", "Power bank", "Camera and memory card", "Universal adapter"]
+    },
+    {
+      "category": "Day bag",
+      "items": ["Refillable water bottle", "Foldable tote", "Snacks", "Compact umbrella"]
+    }
+  ],
+  "extras": {
+    "jaipur": [
+      "Light cotton layers",
+      "Scarf for temple visits",
+      "Comfortable walking shoes",
+      "Sunglasses and wide-brim hat"
+    ],
+    "goa": [
+      "Reef-safe sunscreen",
+      "Quick-dry swimwear",
+      "Flip-flops",
+      "Mosquito repellent",
+      "Dry bag for the beach"
+    ],
+    "manali": [
+      "Thermal base layers",
+      "Waterproof trekking shoes",
+      "Windproof jacket",
+      "Lip balm and cold cream",
+      "Power bank that survives the cold"
+    ],
+    "udaipur": [
+      "Light cotton layers",
+      "Scarf for temple visits",
+      "Comfortable walking shoes",
+      "Sunglasses and wide-brim hat",
+      "Light shawl for boat evenings"
+    ],
+    "varanasi": [
+      "Modest clothing for temples",
+      "Easy slip-on shoes",
+      "Scarf or stole",
+      "Hand sanitiser and wet wipes",
+      "Small cash for boats and chai"
+    ],
+    "leh": [
+      "Thermal base layers",
+      "Waterproof trekking shoes",
+      "Windproof and sun-proof jacket",
+      "UV sunglasses and cold cream",
+      "Reusable water bottle",
+      "Doctor-approved altitude medicine"
+    ],
+    "munnar": [
+      "Light layers and a fleece for mornings",
+      "Rain jacket and a dry bag",
+      "Waterproof walking shoes",
+      "Insect repellent",
+      "Reusable water bottle"
+    ],
+    "hampi": [
+      "Light breathable clothing",
+      "Wide-brim hat and sunscreen",
+      "Comfortable walking shoes",
+      "Refillable water bottle",
+      "Torch for sunrise climbs"
+    ]
+  }
+}

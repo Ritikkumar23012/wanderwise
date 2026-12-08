@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: wanderwise
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 20.19.0
+      - key: NODE_ENV
+        value: production
+      - key: WW_USER_AGENT
+        value: WanderWise/1.0 (+https://github.com/Ritikkumar23012/wanderwise)

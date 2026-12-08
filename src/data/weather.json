@@ -1,0 +1,74 @@
+{
+  "jaipur": [
+    { "condition": "sunny", "label": "Clear and dry", "highC": 27, "lowC": 13, "precipitationChance": 5 },
+    { "condition": "sunny", "label": "Bright sunshine", "highC": 29, "lowC": 15, "precipitationChance": 0 },
+    { "condition": "partly-cloudy", "label": "Hazy sun", "highC": 28, "lowC": 14, "precipitationChance": 10 },
+    { "condition": "sunny", "label": "Clear skies", "highC": 26, "lowC": 12, "precipitationChance": 5 },
+    { "condition": "partly-cloudy", "label": "Light clouds", "highC": 25, "lowC": 11, "precipitationChance": 15 },
+    { "condition": "sunny", "label": "Dry and warm", "highC": 28, "lowC": 14, "precipitationChance": 0 },
+    { "condition": "sunny", "label": "Clear evening", "highC": 27, "lowC": 13, "precipitationChance": 5 }
+  ],
+  "goa": [
+    { "condition": "sunny", "label": "Beach-perfect sun", "highC": 31, "lowC": 22, "precipitationChance": 5 },
+    { "condition": "partly-cloudy", "label": "Warm with clouds", "highC": 32, "lowC": 23, "precipitationChance": 10 },
+    { "condition": "sunny", "label": "Clear and breezy", "highC": 31, "lowC": 22, "precipitationChance": 0 },
+    { "condition": "rain", "label": "Short afternoon shower", "highC": 29, "lowC": 23, "precipitationChance": 55 },
+    { "condition": "partly-cloudy", "label": "Humid and bright", "highC": 32, "lowC": 24, "precipitationChance": 20 },
+    { "condition": "sunny", "label": "Sun all day", "highC": 33, "lowC": 23, "precipitationChance": 5 },
+    { "condition": "thunder", "label": "Evening thunderstorm", "highC": 30, "lowC": 23, "precipitationChance": 65 }
+  ],
+  "manali": [
+    { "condition": "partly-cloudy", "label": "Crisp mountain air", "highC": 16, "lowC": 4, "precipitationChance": 10 },
+    { "condition": "sunny", "label": "Clear peaks", "highC": 17, "lowC": 3, "precipitationChance": 5 },
+    { "condition": "rain", "label": "Light valley shower", "highC": 14, "lowC": 5, "precipitationChance": 50 },
+    { "condition": "cloudy", "label": "Low clouds", "highC": 13, "lowC": 4, "precipitationChance": 35 },
+    { "condition": "sunny", "label": "Bright and cold", "highC": 15, "lowC": 2, "precipitationChance": 5 },
+    { "condition": "snow", "label": "Snow above 2,500 m", "highC": 9, "lowC": -1, "precipitationChance": 45 },
+    { "condition": "partly-cloudy", "label": "Clearing skies", "highC": 16, "lowC": 3, "precipitationChance": 15 }
+  ],
+  "udaipur": [
+    { "condition": "sunny", "label": "Clear lake light", "highC": 27, "lowC": 13, "precipitationChance": 5 },
+    { "condition": "sunny", "label": "Bright and dry", "highC": 29, "lowC": 15, "precipitationChance": 0 },
+    { "condition": "partly-cloudy", "label": "Hazy sun", "highC": 28, "lowC": 14, "precipitationChance": 10 },
+    { "condition": "sunny", "label": "Cool evenings", "highC": 26, "lowC": 11, "precipitationChance": 5 },
+    { "condition": "partly-cloudy", "label": "Light clouds", "highC": 25, "lowC": 10, "precipitationChance": 15 },
+    { "condition": "sunny", "label": "Warm afternoons", "highC": 28, "lowC": 14, "precipitationChance": 0 },
+    { "condition": "sunny", "label": "Clear sunset", "highC": 27, "lowC": 12, "precipitationChance": 5 }
+  ],
+  "varanasi": [
+    { "condition": "partly-cloudy", "label": "Misty mornings", "highC": 26, "lowC": 12, "precipitationChance": 10 },
+    { "condition": "sunny", "label": "Clear ghat weather", "highC": 27, "lowC": 13, "precipitationChance": 5 },
+    { "condition": "partly-cloudy", "label": "Hazy sun", "highC": 28, "lowC": 14, "precipitationChance": 15 },
+    { "condition": "sunny", "label": "Dry and bright", "highC": 25, "lowC": 11, "precipitationChance": 0 },
+    { "condition": "cloudy", "label": "Overcast", "highC": 24, "lowC": 10, "precipitationChance": 25 },
+    { "condition": "sunny", "label": "Warm afternoon", "highC": 26, "lowC": 12, "precipitationChance": 5 },
+    { "condition": "partly-cloudy", "label": "Soft evening light", "highC": 25, "lowC": 11, "precipitationChance": 10 }
+  ],
+  "leh": [
+    { "condition": "sunny", "label": "High-altitude sun", "highC": 22, "lowC": 8, "precipitationChance": 5 },
+    { "condition": "partly-cloudy", "label": "Thin clouds", "highC": 21, "lowC": 7, "precipitationChance": 10 },
+    { "condition": "sunny", "label": "Clear passes", "highC": 23, "lowC": 9, "precipitationChance": 0 },
+    { "condition": "partly-cloudy", "label": "Windy afternoon", "highC": 20, "lowC": 6, "precipitationChance": 10 },
+    { "condition": "rain", "label": "Brief valley shower", "highC": 17, "lowC": 6, "precipitationChance": 35 },
+    { "condition": "sunny", "label": "Deep blue sky", "highC": 22, "lowC": 8, "precipitationChance": 5 },
+    { "condition": "partly-cloudy", "label": "Cool evening", "highC": 19, "lowC": 5, "precipitationChance": 10 }
+  ],
+  "munnar": [
+    { "condition": "partly-cloudy", "label": "Misty mornings", "highC": 24, "lowC": 14, "precipitationChance": 20 },
+    { "condition": "sunny", "label": "Clear tea valleys", "highC": 26, "lowC": 15, "precipitationChance": 10 },
+    { "condition": "rain", "label": "Afternoon showers", "highC": 23, "lowC": 15, "precipitationChance": 55 },
+    { "condition": "cloudy", "label": "Low cloud", "highC": 22, "lowC": 14, "precipitationChance": 40 },
+    { "condition": "rain", "label": "Monsoon drizzle", "highC": 21, "lowC": 14, "precipitationChance": 70 },
+    { "condition": "partly-cloudy", "label": "Clearing skies", "highC": 23, "lowC": 13, "precipitationChance": 25 },
+    { "condition": "sunny", "label": "Crisp and bright", "highC": 25, "lowC": 13, "precipitationChance": 10 }
+  ],
+  "hampi": [
+    { "condition": "sunny", "label": "Dry heat", "highC": 33, "lowC": 19, "precipitationChance": 5 },
+    { "condition": "sunny", "label": "Bright and hot", "highC": 35, "lowC": 20, "precipitationChance": 0 },
+    { "condition": "sunny", "label": "Clear boulder light", "highC": 37, "lowC": 22, "precipitationChance": 5 },
+    { "condition": "partly-cloudy", "label": "Humid build-up", "highC": 35, "lowC": 24, "precipitationChance": 20 },
+    { "condition": "rain", "label": "Pre-monsoon showers", "highC": 33, "lowC": 23, "precipitationChance": 45 },
+    { "condition": "rain", "label": "Monsoon green", "highC": 30, "lowC": 22, "precipitationChance": 65 },
+    { "condition": "partly-cloudy", "label": "Cooling down", "highC": 29, "lowC": 20, "precipitationChance": 25 }
+  ]
+}

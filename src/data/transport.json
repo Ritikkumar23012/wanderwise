@@ -1,0 +1,587 @@
+{
+  "modes": [
+    {
+      "mode": "flight",
+      "label": "Flight",
+      "speedKmph": 650,
+      "overheadMinutes": 150,
+      "distanceMultiplier": 1.05,
+      "baseFare": { "min": 1200, "max": 2800 },
+      "perKm": { "min": 1.1, "max": 2.6 },
+      "pricing": "perPerson",
+      "comfort": 4,
+      "frequency": "8–14 direct flights daily from major cities",
+      "pros": [
+        "Fastest door-to-door option",
+        "Comfortable and predictable",
+        "Best way to protect a short itinerary"
+      ],
+      "cons": [
+        "Airport transfers add 2+ hours",
+        "Fares spike on weekends and holidays",
+        "Low-cost carriers charge for baggage"
+      ],
+      "bestFor": "Travellers with limited leave",
+      "recommendedForStyles": ["luxury"]
+    },
+    {
+      "mode": "train",
+      "label": "Train",
+      "speedKmph": 55,
+      "overheadMinutes": 40,
+      "distanceMultiplier": 1.18,
+      "baseFare": { "min": 150, "max": 500 },
+      "perKm": { "min": 0.35, "max": 1.4 },
+      "pricing": "perPerson",
+      "comfort": 3,
+      "frequency": "20+ trains daily, including overnight services",
+      "pros": [
+        "Best value for longer journeys",
+        "Overnight trains save a hotel night",
+        "You see the countryside, not a seatback screen"
+      ],
+      "cons": [
+        "Tickets sell out on popular dates",
+        "Delays are common in monsoon",
+        "Station transfers add friction"
+      ],
+      "bestFor": "Budget and overnight travellers",
+      "recommendedForStyles": ["budget", "standard"]
+    },
+    {
+      "mode": "bus",
+      "label": "Bus",
+      "speedKmph": 45,
+      "overheadMinutes": 25,
+      "distanceMultiplier": 1.2,
+      "baseFare": { "min": 100, "max": 350 },
+      "perKm": { "min": 0.5, "max": 1.2 },
+      "pricing": "perPerson",
+      "comfort": 2,
+      "frequency": "Volvo and sleeper coaches every hour",
+      "pros": [
+        "Frequent departures, easy last-minute booking",
+        "Overnight sleepers are very affordable",
+        "Boarding points are usually central"
+      ],
+      "cons": [
+        "Long journeys can be tiring",
+        "Highway food stops are hit or miss",
+        "Less luggage space than a train"
+      ],
+      "bestFor": "Spontaneous weekend trips",
+      "recommendedForStyles": ["budget"]
+    },
+    {
+      "mode": "car",
+      "label": "Car / Cab",
+      "speedKmph": 55,
+      "overheadMinutes": 10,
+      "distanceMultiplier": 1.22,
+      "baseFare": { "min": 0, "max": 0 },
+      "perKm": { "min": 8.5, "max": 13 },
+      "pricing": "perVehicle",
+      "comfort": 3,
+      "frequency": "On demand, 24×7",
+      "pros": [
+        "Door-to-door with no transfers",
+        "Great for families and groups",
+        "Stop where and when you like"
+      ],
+      "cons": [
+        "Tolls and parking are extra",
+        "Driver fatigue on long routes",
+        "City traffic slows the estimate"
+      ],
+      "bestFor": "Families and small groups",
+      "recommendedForStyles": ["standard", "luxury"]
+    },
+    {
+      "mode": "bike",
+      "label": "Bike",
+      "speedKmph": 45,
+      "overheadMinutes": 20,
+      "distanceMultiplier": 1.25,
+      "baseFare": { "min": 0, "max": 0 },
+      "perKm": { "min": 1.5, "max": 2.4 },
+      "pricing": "perVehicle",
+      "comfort": 2,
+      "frequency": "Anytime, self-ride",
+      "pros": [
+        "Cheapest way to move two people",
+        "Total freedom on scenic routes",
+        "Parking is rarely a problem"
+      ],
+      "cons": [
+        "Weather decides your day",
+        "Riding at night is risky",
+        "Not suitable for long distances with luggage"
+      ],
+      "bestFor": "Adventure riders and couples",
+      "recommendedForStyles": ["budget"]
+    }
+  ],
+  "destinations": {
+    "jaipur": {
+      "airport": "Jaipur International Airport (JAI)",
+      "railhead": "Jaipur Junction (JP)",
+      "busStand": "Sindhi Camp Bus Stand",
+      "lastMile": { "cab": [320, 520], "auto": [120, 220], "bus": [80, 160] },
+      "cityNote": "The walled city is compact; autos are usually cheaper than app cabs for short hops."
+    },
+    "goa": {
+      "airport": "Manohar International Airport (GOX)",
+      "railhead": "Thivim Railway Station (THVM)",
+      "busStand": "Panaji KTC Bus Stand",
+      "lastMile": { "cab": [450, 750], "auto": [150, 300], "bus": [30, 60] },
+      "cityNote": "Distances between beaches are longer than they look. A scooter or a day-hire cab beats app cabs."
+    },
+    "manali": {
+      "airport": "Bhuntar Airport (KUU) — seasonal",
+      "railhead": "Joginder Nagar (JDN) via Chandigarh",
+      "busStand": "Manali New Bus Stand",
+      "lastMile": { "cab": [350, 600], "auto": [150, 250], "bus": [20, 50] },
+      "cityNote": "Most attractions sit within 5–15 km of Mall Road. Shared taxis are the local hack for Solang and Naggar."
+    },
+    "udaipur": {
+      "airport": "Maharana Pratap Airport (UDR)",
+      "railhead": "Udaipur City (UDZ)",
+      "busStand": "Udiapole Bus Stand",
+      "lastMile": { "cab": [300, 500], "auto": [100, 200], "bus": [60, 120] },
+      "cityNote": "The old city is walkable; autos are best for the palace and Sajjangarh. Lake boats are ticketed separately."
+    },
+    "varanasi": {
+      "airport": "Lal Bahadur Shastri International (VNS)",
+      "railhead": "Varanasi Junction (BSB)",
+      "busStand": "Cantt Bus Stand",
+      "lastMile": { "cab": [350, 550], "auto": [100, 200], "bus": [20, 50] },
+      "cityNote": "Cars cannot reach the ghats. Take an e-rickshaw to Godowlia, then walk. Allow extra time during aarti."
+    },
+    "leh": {
+      "airport": "Kushok Bakula Rimpochee (IXL)",
+      "railhead": "No railhead — road via Manali or Srinagar",
+      "busStand": "Leh Bus Stand",
+      "lastMile": { "cab": [350, 600], "auto": [150, 250], "bus": [30, 60] },
+      "cityNote": "Acclimatise for 24–48 hours before long drives. Shared taxis are the standard way to Nubra and Pangong."
+    },
+    "munnar": {
+      "airport": "Cochin International (COK) — 110 km",
+      "railhead": "Aluva (AWY) — 108 km",
+      "busStand": "Munnar KSRTC Bus Stand",
+      "lastMile": { "cab": [1800, 2600], "auto": [120, 220], "bus": [100, 160] },
+      "cityNote": "The nearest airport and railhead are both in the Kochi area; pre-book a cab or take the KSRTC bus up. Local buses are frequent on the Mattupetty road."
+    },
+    "hampi": {
+      "airport": "Hubballi (HBX) — 160 km / Bengaluru (BLR) — 350 km",
+      "railhead": "Hosapete Junction (HPT) — 13 km",
+      "busStand": "Hampi Bus Stand / Hosapete",
+      "lastMile": { "cab": [500, 900], "auto": [150, 300], "bus": [20, 50] },
+      "cityNote": "Hosapete is the transport hub; autos and buses run to Hampi village. Bicycles and scooters are the best way around the ruins."
+    }
+  },
+  "local": {
+    "jaipur": [
+      {
+        "id": "jaipur-metro",
+        "mode": "metro",
+        "name": "Pink Line metro",
+        "fare": "₹10–30 per ride",
+        "tips": [
+          "Best for Badi Chaupar and the railway station",
+          "Buy a stored-value card if you are staying 3+ days"
+        ],
+        "apps": ["Jaipur Metro"]
+      },
+      {
+        "id": "jaipur-bus",
+        "mode": "bus",
+        "name": "Low-floor city bus",
+        "fare": "₹10–25 per ride",
+        "tips": ["Frequent on the Tonk Road corridor", "Keep small change handy"],
+        "apps": ["JCTSL"]
+      },
+      {
+        "id": "jaipur-auto",
+        "mode": "auto",
+        "name": "Shared & reserved auto",
+        "fare": "₹30 shared / ₹100–180 reserved",
+        "tips": ["Agree the fare before getting in", "Shared autos are fastest in the old city"],
+        "apps": []
+      },
+      {
+        "id": "jaipur-taxi",
+        "mode": "taxi",
+        "name": "Local taxi (day hire)",
+        "fare": "₹1,800–2,500 per day",
+        "tips": ["Ideal for a full fort loop", "Ask the hotel for a fixed quote"],
+        "apps": ["Rajasthan Taxi"]
+      },
+      {
+        "id": "jaipur-app-cab",
+        "mode": "app-cab",
+        "name": "Ola / Uber",
+        "fare": "₹90–200 for 5 km",
+        "tips": ["Surge pricing between 6–9 pm", "Pickup points inside the walled city can be confusing"],
+        "apps": ["Ola", "Uber", "inDrive"]
+      },
+      {
+        "id": "jaipur-rental",
+        "mode": "rental",
+        "name": "Scooter & bicycle rental",
+        "fare": "₹400–700 per day",
+        "tips": ["Helmets are mandatory", "Check brakes and tyre pressure before you ride"],
+        "apps": ["Bounce", "Royal Brothers"]
+      }
+    ],
+    "goa": [
+      {
+        "id": "goa-bus",
+        "mode": "bus",
+        "name": "Kadamba / KTC bus",
+        "fare": "₹10–40 per ride",
+        "tips": ["Cheap but slow between beaches", "The last buses leave earlier than you think"],
+        "apps": ["Goa Miles"]
+      },
+      {
+        "id": "goa-auto",
+        "mode": "auto",
+        "name": "Goa auto",
+        "fare": "₹150–300 for a short hop",
+        "tips": ["Autos do not use meters — negotiate", "Night fares are noticeably higher"],
+        "apps": []
+      },
+      {
+        "id": "goa-taxi",
+        "mode": "taxi",
+        "name": "Local taxi",
+        "fare": "₹400+ for 10 km",
+        "tips": ["The airport prepaid counter is reliable", "Shared taxis run on fixed routes"],
+        "apps": ["GoaMiles"]
+      },
+      {
+        "id": "goa-app-cab",
+        "mode": "app-cab",
+        "name": "GoaMiles / Ola",
+        "fare": "₹150–350 for 10 km",
+        "tips": ["GoaMiles is the local licensed app", "Coverage thins out in south Goa"],
+        "apps": ["GoaMiles", "Ola", "Uber"]
+      },
+      {
+        "id": "goa-scooter",
+        "mode": "rental",
+        "name": "Scooter rental",
+        "fare": "₹350–600 per day",
+        "tips": ["Carry your licence", "Avoid riding after dark on unfamiliar roads"],
+        "apps": ["Royal Brothers", "Bounce"]
+      },
+      {
+        "id": "goa-ferry",
+        "mode": "ferry",
+        "name": "River ferry",
+        "fare": "₹10–20 per crossing",
+        "tips": ["The Panaji–Betim ferry saves a long detour", "Most ferries stop around sunset"],
+        "apps": []
+      }
+    ],
+    "manali": [
+      {
+        "id": "manali-bus",
+        "mode": "bus",
+        "name": "HRTC local bus",
+        "fare": "₹10–40 per ride",
+        "tips": ["Runs along Mall Road and to Vashisht", "Buses to Solang leave from the main stand"],
+        "apps": ["HimSUTRA"]
+      },
+      {
+        "id": "manali-shared-taxi",
+        "mode": "shared-taxi",
+        "name": "Shared taxi / Tempo traveller",
+        "fare": "₹50–150 per seat",
+        "tips": ["Fixed per-seat fares to Solang and Naggar", "Wait for the vehicle to fill up"],
+        "apps": []
+      },
+      {
+        "id": "manali-auto",
+        "mode": "auto",
+        "name": "Local auto",
+        "fare": "₹100–200 for a short hop",
+        "tips": ["Limited availability after 8 pm", "Agree the fare first"],
+        "apps": []
+      },
+      {
+        "id": "manali-taxi",
+        "mode": "taxi",
+        "name": "Private taxi (day hire)",
+        "fare": "₹1,800–2,500 per day",
+        "tips": ["Best for Atal Tunnel and Sissu", "Confirm permit costs are included"],
+        "apps": ["Himachal Cabs"]
+      },
+      {
+        "id": "manali-app-cab",
+        "mode": "app-cab",
+        "name": "Ola / Uber (limited)",
+        "fare": "₹150–300",
+        "tips": ["Availability is patchy outside town", "Book ahead for early departures"],
+        "apps": ["Ola", "Uber"]
+      },
+      {
+        "id": "manali-bike",
+        "mode": "rental",
+        "name": "Royal Enfield / scooter rental",
+        "fare": "₹800–1,500 per day",
+        "tips": ["Check tyre tread for mountain roads", "Carry a rain liner even in summer"],
+        "apps": ["Royal Brothers", "Himalayan Riders"]
+      }
+    ],
+    "udaipur": [
+      {
+        "id": "udaipur-bus",
+        "mode": "bus",
+        "name": "City bus",
+        "fare": "₹10–25 per ride",
+        "tips": ["Useful for the railway station and Fateh Sagar", "Services thin out after 9 pm"],
+        "apps": []
+      },
+      {
+        "id": "udaipur-auto",
+        "mode": "auto",
+        "name": "Shared & reserved auto",
+        "fare": "₹40 shared / ₹100–180 reserved",
+        "tips": ["Agree the fare before getting in", "Autos cannot enter the narrow old-city lanes"],
+        "apps": []
+      },
+      {
+        "id": "udaipur-taxi",
+        "mode": "taxi",
+        "name": "Local taxi (day hire)",
+        "fare": "₹1,800–2,500 per day",
+        "tips": ["Best for Sajjangarh and Shilpgram in one loop", "Ask the hotel for a fixed quote"],
+        "apps": ["Rajasthan Taxi"]
+      },
+      {
+        "id": "udaipur-app-cab",
+        "mode": "app-cab",
+        "name": "Ola / Uber",
+        "fare": "₹90–200 for 5 km",
+        "tips": ["Pickup points near the ghats are limited", "Surge pricing around the evening show"],
+        "apps": ["Ola", "Uber", "inDrive"]
+      },
+      {
+        "id": "udaipur-rental",
+        "mode": "rental",
+        "name": "Scooter rental",
+        "fare": "₹350–600 per day",
+        "tips": ["Helmets are mandatory", "The Sajjangarh road is steep — check the brakes"],
+        "apps": ["Bounce", "Royal Brothers"]
+      },
+      {
+        "id": "udaipur-boat",
+        "mode": "ferry",
+        "name": "Lake Pichola boat",
+        "fare": "₹400–800 per person",
+        "tips": ["Sunset slots sell out; book earlier in the day", "The shared boat from Rameshwar Ghat is the cheapest"],
+        "apps": []
+      }
+    ],
+    "varanasi": [
+      {
+        "id": "varanasi-eriickshaw",
+        "mode": "auto",
+        "name": "E-rickshaw",
+        "fare": "₹30–80 for a short hop",
+        "tips": ["The fastest way through the old city", "Agree the fare before boarding"],
+        "apps": []
+      },
+      {
+        "id": "varanasi-bus",
+        "mode": "bus",
+        "name": "City bus",
+        "fare": "₹10–25 per ride",
+        "tips": ["Useful between the cantonment and Godowlia", "Not practical inside the ghat lanes"],
+        "apps": []
+      },
+      {
+        "id": "varanasi-taxi",
+        "mode": "taxi",
+        "name": "Local taxi",
+        "fare": "₹1,500–2,200 per day",
+        "tips": ["Needed for Sarnath and Ramnagar", "Cars stop at the edge of the old city"],
+        "apps": ["Varanasi Cabs"]
+      },
+      {
+        "id": "varanasi-app-cab",
+        "mode": "app-cab",
+        "name": "Ola / Uber",
+        "fare": "₹100–220 for 5 km",
+        "tips": ["Limited near the ghats; set the pickup at Godowlia", "Allow extra time for aarti traffic"],
+        "apps": ["Ola", "Uber"]
+      },
+      {
+        "id": "varanasi-cycle",
+        "mode": "auto",
+        "name": "Cycle rickshaw",
+        "fare": "₹50–120 for a short hop",
+        "tips": ["Best for short flat stretches", "Agree the price first; tips are appreciated"],
+        "apps": []
+      },
+      {
+        "id": "varanasi-boat",
+        "mode": "ferry",
+        "name": "Ganga boat",
+        "fare": "₹100–500 per person",
+        "tips": ["Sunrise trips are the classic", "Life jackets are mandatory; check the boat before boarding"],
+        "apps": []
+      }
+    ],
+    "leh": [
+      {
+        "id": "leh-shared-taxi",
+        "mode": "shared-taxi",
+        "name": "Shared taxi / tempo",
+        "fare": "₹300–800 per seat",
+        "tips": ["Fixed per-seat fares to Nubra and Pangong", "Vehicles leave early and wait to fill"],
+        "apps": []
+      },
+      {
+        "id": "leh-taxi",
+        "mode": "taxi",
+        "name": "Private taxi (day hire)",
+        "fare": "₹3,000–5,500 per day",
+        "tips": ["Confirm permits and fuel are included", "Book a local driver who knows the passes"],
+        "apps": ["Ladakh Cabs"]
+      },
+      {
+        "id": "leh-bus",
+        "mode": "bus",
+        "name": "HRTC / local bus",
+        "fare": "₹20–60 per ride",
+        "tips": ["Cheap for the Indus valley villages", "Services are infrequent outside summer"],
+        "apps": []
+      },
+      {
+        "id": "leh-bike",
+        "mode": "rental",
+        "name": "Royal Enfield rental",
+        "fare": "₹1,200–2,000 per day",
+        "tips": ["Carry your licence and a copy of the permit", "Check brakes, tyres and fuel before leaving Leh"],
+        "apps": ["Ladakh Riders", "Royal Brothers"]
+      },
+      {
+        "id": "leh-app-cab",
+        "mode": "app-cab",
+        "name": "Ola / Uber (very limited)",
+        "fare": "₹150–300",
+        "tips": ["Coverage is patchy outside Leh town", "Do not rely on an app for airport pickups"],
+        "apps": ["Ola", "Uber"]
+      },
+      {
+        "id": "leh-auto",
+        "mode": "auto",
+        "name": "Local auto",
+        "fare": "₹100–250 for a short hop",
+        "tips": ["Limited availability after dark", "Agree the fare before getting in"],
+        "apps": []
+      }
+    ],
+    "munnar": [
+      {
+        "id": "munnar-ksrtc",
+        "mode": "bus",
+        "name": "KSRTC local bus",
+        "fare": "₹10–40 per ride",
+        "tips": ["Frequent services on the Mattupetty and Top Station roads", "Buses stop running early in the evening"],
+        "apps": []
+      },
+      {
+        "id": "munnar-jeep",
+        "mode": "cab",
+        "name": "Jeep hire (Kolukkumalai)",
+        "fare": "₹2,200–3,000 return",
+        "tips": ["A normal car cannot manage the last track", "Book the previous evening for a 4 am start"],
+        "apps": []
+      },
+      {
+        "id": "munnar-taxi",
+        "mode": "taxi",
+        "name": "Local taxi (day hire)",
+        "fare": "₹2,000–2,800 per day",
+        "tips": ["Best for a full waterfall and viewpoint loop", "Confirm whether fuel and parking are included"],
+        "apps": ["Kerala Cabs"]
+      },
+      {
+        "id": "munnar-auto",
+        "mode": "auto",
+        "name": "Auto rickshaw",
+        "fare": "₹50–150 for a short hop",
+        "tips": ["Fine inside town and to the Tea Museum", "Not practical for the long viewpoint roads"],
+        "apps": []
+      },
+      {
+        "id": "munnar-app-cab",
+        "mode": "app-cab",
+        "name": "Ola / Uber (limited)",
+        "fare": "₹150–350",
+        "tips": ["Pickup is unreliable outside town", "Use the hotel taxi desk for longer trips"],
+        "apps": ["Ola", "Uber"]
+      },
+      {
+        "id": "munnar-bike",
+        "mode": "rental",
+        "name": "Scooter / bike rental",
+        "fare": "₹500–900 per day",
+        "tips": ["Helmets are mandatory", "The ghat roads are steep and often wet — check the brakes"],
+        "apps": ["Royal Brothers"]
+      }
+    ],
+    "hampi": [
+      {
+        "id": "hampi-bicycle",
+        "mode": "rental",
+        "name": "Bicycle rental",
+        "fare": "₹150–300 per day",
+        "tips": ["The best way to cover the ruins", "Carry water; shade is scarce by midday"],
+        "apps": []
+      },
+      {
+        "id": "hampi-scooter",
+        "mode": "rental",
+        "name": "Scooter rental",
+        "fare": "₹400–700 per day",
+        "tips": ["Useful for Sanapur and Daroji", "Helmets and a valid licence are required"],
+        "apps": []
+      },
+      {
+        "id": "hampi-auto",
+        "mode": "auto",
+        "name": "Auto rickshaw",
+        "fare": "₹100–400 per trip",
+        "tips": ["Fixed rates for the main monument circuit", "Agree the fare and waiting time up front"],
+        "apps": []
+      },
+      {
+        "id": "hampi-bus",
+        "mode": "bus",
+        "name": "KSRTC bus",
+        "fare": "₹15–50 per ride",
+        "tips": ["Connects Hampi village with Hosapete", "Useful for the railway station"],
+        "apps": []
+      },
+      {
+        "id": "hampi-ferry",
+        "mode": "ferry",
+        "name": "Tungabhadra coracle ferry",
+        "fare": "₹50–100 per person",
+        "tips": ["Crosses to the cafe side near Virupaksha", "Services stop after dusk; take the road bridge instead"],
+        "apps": []
+      },
+      {
+        "id": "hampi-taxi",
+        "mode": "taxi",
+        "name": "Taxi (day hire)",
+        "fare": "₹1,800–2,500 per day",
+        "tips": ["Best for Daroji and the airport run", "Hosapete has the largest fleet"],
+        "apps": ["Karnataka Cabs"]
+      }
+    ]
+  }
+}

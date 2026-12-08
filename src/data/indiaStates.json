@@ -1,0 +1,685 @@
+[
+  {
+    "id": "andhra-pradesh",
+    "iso": "IN-AP",
+    "name": "Andhra Pradesh",
+    "type": "State",
+    "region": "South",
+    "capital": "Amaravati",
+    "hub": { "name": "Visakhapatnam", "lat": 17.6868, "lng": 83.2185 },
+    "bestTime": "October – March",
+    "summary": "Coastal temple towns, coffee hills and some of India's oldest cave art.",
+    "destinations": [],
+    "places": [
+      { "name": "Araku Valley", "city": "Visakhapatnam", "category": "Nature", "note": "Coffee country and tribal markets, reached by a scenic ghat train." },
+      { "name": "Borra Caves", "city": "Anantagiri", "category": "Nature", "note": "Million-year-old limestone caves with dramatic lighting." },
+      { "name": "Tirumala Temple", "city": "Tirupati", "category": "Spiritual", "note": "One of India's most visited temples; book darshan online." },
+      { "name": "Undavalli Caves", "city": "Vijayawada", "category": "History", "note": "Rock-cut caves with a giant reclining Vishnu." },
+      { "name": "RK Beach", "city": "Visakhapatnam", "category": "Beach", "note": "Evening promenade, submarine museum and street food." }
+    ]
+  },
+  {
+    "id": "arunachal-pradesh",
+    "iso": "IN-AR",
+    "name": "Arunachal Pradesh",
+    "type": "State",
+    "region": "Northeast",
+    "capital": "Itanagar",
+    "hub": { "name": "Itanagar", "lat": 27.0844, "lng": 93.6053 },
+    "bestTime": "October – April",
+    "summary": "Himalayan monasteries, rainforest valleys and villages that feel a world away.",
+    "destinations": [],
+    "places": [
+      { "name": "Tawang Monastery", "city": "Tawang", "category": "Spiritual", "note": "India's largest monastery, above the Tawang valley." },
+      { "name": "Sela Pass", "city": "Tawang road", "category": "Nature", "note": "High-altitude pass with a frozen lake; check road status." },
+      { "name": "Ziro Valley", "city": "Ziro", "category": "Nature", "note": "Rice fields and Apatani villages; best during the music festival." },
+      { "name": "Namdapha National Park", "city": "Changlang", "category": "Nature", "note": "Rainforest wilderness; permits and guides required." },
+      { "name": "Golden Pagoda", "city": "Namsai", "category": "Spiritual", "note": "Thai-style monastery on the plains." }
+    ]
+  },
+  {
+    "id": "assam",
+    "iso": "IN-AS",
+    "name": "Assam",
+    "type": "State",
+    "region": "Northeast",
+    "capital": "Dispur",
+    "hub": { "name": "Guwahati", "lat": 26.1445, "lng": 91.7362 },
+    "bestTime": "October – April",
+    "summary": "Rhinos, river islands and tea gardens along the Brahmaputra.",
+    "destinations": [],
+    "places": [
+      { "name": "Kaziranga National Park", "city": "Golaghat", "category": "Nature", "note": "Rhinos in tall elephant grass; book a jeep safari early." },
+      { "name": "Majuli", "city": "Majuli", "category": "Nature", "note": "River island of satras and mask-making." },
+      { "name": "Kamakhya Temple", "city": "Guwahati", "category": "Spiritual", "note": "Hilltop Shakti temple above the Brahmaputra." },
+      { "name": "Jorhat tea estates", "city": "Jorhat", "category": "Nature", "note": "Colonial bungalows, tastings and slow afternoons." },
+      { "name": "Manas National Park", "city": "Barpeta", "category": "Nature", "note": "A UNESCO site with far fewer crowds than Kaziranga." }
+    ]
+  },
+  {
+    "id": "bihar",
+    "iso": "IN-BR",
+    "name": "Bihar",
+    "type": "State",
+    "region": "East",
+    "capital": "Patna",
+    "hub": { "name": "Bodh Gaya", "lat": 24.6961, "lng": 84.9869 },
+    "bestTime": "October – March",
+    "summary": "Buddhist pilgrimage sites, ancient universities and Ganga-side towns.",
+    "destinations": [],
+    "places": [
+      { "name": "Mahabodhi Temple", "city": "Bodh Gaya", "category": "Spiritual", "note": "UNESCO site where the Buddha attained enlightenment." },
+      { "name": "Nalanda ruins", "city": "Nalanda", "category": "History", "note": "Ancient university foundations and an excellent museum." },
+      { "name": "Rajgir", "city": "Rajgir", "category": "History", "note": "Hills, hot springs and the Vulture's Peak ropeway." },
+      { "name": "Vikramshila", "city": "Bhagalpur", "category": "History", "note": "Quiet Buddhist ruins beside the Ganga." },
+      { "name": "Patan Devi", "city": "Patna", "category": "Spiritual", "note": "One of Patna's oldest surviving temples." }
+    ]
+  },
+  {
+    "id": "chandigarh",
+    "iso": "IN-CH",
+    "name": "Chandigarh",
+    "type": "Union Territory",
+    "region": "North",
+    "capital": "Chandigarh",
+    "hub": { "name": "Chandigarh", "lat": 30.7333, "lng": 76.7794 },
+    "bestTime": "October – March",
+    "summary": "Le Corbusier's planned city, with gardens and a famous rock labyrinth.",
+    "destinations": [],
+    "places": [
+      { "name": "Rock Garden", "city": "Chandigarh", "category": "Photography", "note": "Nek Chand's recycled-sculpture labyrinth." },
+      { "name": "Sukhna Lake", "city": "Chandigarh", "category": "Nature", "note": "Morning walkers, paddle boats and the Shivalik backdrop." },
+      { "name": "Capitol Complex", "city": "Chandigarh", "category": "History", "note": "Le Corbusier's UNESCO-listed geometry; guided tours." },
+      { "name": "Rose Garden", "city": "Chandigarh", "category": "Nature", "note": "One of Asia's largest rose gardens, best in February." },
+      { "name": "Sector 17 Plaza", "city": "Chandigarh", "category": "Shopping", "note": "Pedestrian shopping, coffee and people-watching." }
+    ]
+  },
+  {
+    "id": "chhattisgarh",
+    "iso": "IN-CT",
+    "name": "Chhattisgarh",
+    "type": "State",
+    "region": "Central",
+    "capital": "Raipur",
+    "hub": { "name": "Jagdalpur", "lat": 19.0748, "lng": 82.0354 },
+    "bestTime": "October – March",
+    "summary": "Waterfalls, tribal craft and deep sal forests in the Bastar region.",
+    "destinations": [],
+    "places": [
+      { "name": "Chitrakote Falls", "city": "Bastar", "category": "Nature", "note": "Wide horseshoe falls on the Indravati; fullest after monsoon." },
+      { "name": "Tirathgarh Falls", "city": "Kanger Valley", "category": "Nature", "note": "Layered falls inside Kanger Valley park." },
+      { "name": "Kanger Valley National Park", "city": "Jagdalpur", "category": "Nature", "note": "Limestone caves and dense sal forest." },
+      { "name": "Bastar tribal market", "city": "Jagdalpur", "category": "Shopping", "note": "Dhokra metalwork and bell-metal craft." },
+      { "name": "Sirpur", "city": "Mahasamund", "category": "History", "note": "Buddhist and temple ruins on the Mahanadi." }
+    ]
+  },
+  {
+    "id": "dadra-nagar-haveli-daman-diu",
+    "iso": "IN-DH",
+    "name": "Dadra & Nagar Haveli and Daman & Diu",
+    "type": "Union Territory",
+    "region": "West",
+    "capital": "Daman",
+    "hub": { "name": "Silvassa", "lat": 20.2738, "lng": 73.0154 },
+    "bestTime": "November – February",
+    "summary": "Portuguese forts and quiet beaches between Gujarat and Maharashtra.",
+    "destinations": [],
+    "places": [
+      { "name": "Vanganga Lake Garden", "city": "Silvassa", "category": "Nature", "note": "Quiet lake garden with walking paths and boats." },
+      { "name": "Tribal Museum", "city": "Silvassa", "category": "History", "note": "Warli and Dhodia craft under one roof." },
+      { "name": "Diu Fort", "city": "Diu", "category": "History", "note": "Portuguese sea fort with cannons over the Arabian Sea." },
+      { "name": "Nagoa Beach", "city": "Diu", "category": "Beach", "note": "Calm crescent beach that is good for swimming." },
+      { "name": "Jampore Beach", "city": "Daman", "category": "Beach", "note": "Casuarina-lined beach just outside Daman." }
+    ]
+  },
+  {
+    "id": "delhi",
+    "iso": "IN-DL",
+    "name": "Delhi",
+    "type": "Union Territory",
+    "region": "North",
+    "capital": "New Delhi",
+    "hub": { "name": "New Delhi", "lat": 28.6139, "lng": 77.209 },
+    "bestTime": "October – March",
+    "summary": "Seven cities in one: Mughal monuments, bazaars and a serious food scene.",
+    "destinations": [],
+    "places": [
+      { "name": "Red Fort", "city": "Old Delhi", "category": "History", "note": "Mughal walls and the evening sound-and-light show." },
+      { "name": "Qutub Minar", "city": "Mehrauli", "category": "History", "note": "13th-century tower and ruins at golden hour." },
+      { "name": "Humayun's Tomb", "city": "Nizamuddin", "category": "History", "note": "The garden tomb that inspired the Taj Mahal." },
+      { "name": "Chandni Chowk", "city": "Old Delhi", "category": "Food", "note": "Paranthe Wali Gali, spice lanes and late-night kebabs." },
+      { "name": "Lodhi Art District", "city": "Lodhi Colony", "category": "Photography", "note": "Open-air murals painted across entire street blocks." }
+    ]
+  },
+  {
+    "id": "goa",
+    "iso": "IN-GA",
+    "name": "Goa",
+    "type": "State",
+    "region": "West",
+    "capital": "Panaji",
+    "hub": { "name": "Panaji", "lat": 15.4909, "lng": 73.8278 },
+    "bestTime": "November – February",
+    "summary": "Beaches, Portuguese lanes, spice farms and seafood served late.",
+    "destinations": ["goa"],
+    "places": [
+      { "name": "Fontainhas", "city": "Panaji", "category": "Photography", "note": "The Latin quarter in mustard, ochre and blue." },
+      { "name": "Palolem Beach", "city": "Canacona", "category": "Beach", "note": "Curved south Goa bay with kayaks and quiet mornings." },
+      { "name": "Dudhsagar Falls", "city": "Mollem", "category": "Nature", "note": "Jeep safari to a four-tiered waterfall." },
+      { "name": "Chapora Fort", "city": "Anjuna", "category": "Viewpoint", "note": "Sunset over the Chapora river and the north coast." },
+      { "name": "Old Goa churches", "city": "Old Goa", "category": "History", "note": "Basilica of Bom Jesus and Se Cathedral." }
+    ]
+  },
+  {
+    "id": "gujarat",
+    "iso": "IN-GJ",
+    "name": "Gujarat",
+    "type": "State",
+    "region": "West",
+    "capital": "Gandhinagar",
+    "hub": { "name": "Ahmedabad", "lat": 23.0225, "lng": 72.5714 },
+    "bestTime": "November – February",
+    "summary": "Salt deserts, Asiatic lions, stepwells and a very good street-food city.",
+    "destinations": [],
+    "places": [
+      { "name": "Rann of Kutch", "city": "Kutch", "category": "Nature", "note": "White salt desert; visit during Rann Utsav." },
+      { "name": "Gir National Park", "city": "Junagadh", "category": "Nature", "note": "The last wild Asiatic lions on earth." },
+      { "name": "Somnath Temple", "city": "Somnath", "category": "Spiritual", "note": "Shoreline Jyotirlinga rebuilt many times over." },
+      { "name": "Modhera Sun Temple", "city": "Modhera", "category": "History", "note": "Solanki-era sun temple beside a stepped tank." },
+      { "name": "Statue of Unity", "city": "Kevadia", "category": "History", "note": "Sardar Patel memorial with valley views and a light show." }
+    ]
+  },
+  {
+    "id": "haryana",
+    "iso": "IN-HR",
+    "name": "Haryana",
+    "type": "State",
+    "region": "North",
+    "capital": "Chandigarh",
+    "hub": { "name": "Kurukshetra", "lat": 29.9695, "lng": 76.8783 },
+    "bestTime": "October – March",
+    "summary": "Mahabharata country, birding wetlands and quick escapes from Delhi.",
+    "destinations": [],
+    "places": [
+      { "name": "Sultanpur National Park", "city": "Gurugram", "category": "Nature", "note": "Birding wetland barely an hour from Delhi." },
+      { "name": "Kurukshetra", "city": "Kurukshetra", "category": "Spiritual", "note": "Brahma Sarovar and the Mahabharata museum." },
+      { "name": "Pinjore Gardens", "city": "Panchkula", "category": "Nature", "note": "Mughal terraced gardens at the Shivalik foothills." },
+      { "name": "Morni Hills", "city": "Panchkula", "category": "Nature", "note": "Quiet hill roads and a lake above the plains." },
+      { "name": "Surajkund", "city": "Faridabad", "category": "History", "note": "Ancient reservoir and the February crafts mela." }
+    ]
+  },
+  {
+    "id": "himachal-pradesh",
+    "iso": "IN-HP",
+    "name": "Himachal Pradesh",
+    "type": "State",
+    "region": "North",
+    "capital": "Shimla",
+    "hub": { "name": "Manali", "lat": 32.2396, "lng": 77.1887 },
+    "bestTime": "March – June & September – November",
+    "summary": "Cedar valleys, high passes and hill towns for every kind of traveller.",
+    "destinations": ["manali"],
+    "places": [
+      { "name": "Solang Valley", "city": "Manali", "category": "Adventure", "note": "Paragliding, zorbing and snow in winter." },
+      { "name": "Spiti Valley", "city": "Spiti", "category": "Nature", "note": "Cold-desert monasteries and whitewashed villages." },
+      { "name": "McLeod Ganj", "city": "Dharamshala", "category": "Spiritual", "note": "Tibetan temples, cafes and the Triund trek." },
+      { "name": "Shimla Ridge", "city": "Shimla", "category": "History", "note": "Colonial Mall Road and the Kalka toy train." },
+      { "name": "Parvati Valley", "city": "Kasol", "category": "Nature", "note": "Riverside trails, hot springs and pine forest." }
+    ]
+  },
+  {
+    "id": "jammu-and-kashmir",
+    "iso": "IN-JK",
+    "name": "Jammu and Kashmir",
+    "type": "Union Territory",
+    "region": "North",
+    "capital": "Srinagar (summer) / Jammu (winter)",
+    "hub": { "name": "Srinagar", "lat": 34.0837, "lng": 74.7973 },
+    "bestTime": "April – October",
+    "summary": "Dal Lake houseboats, Mughal gardens and meadow valleys under snow peaks.",
+    "destinations": [],
+    "places": [
+      { "name": "Dal Lake", "city": "Srinagar", "category": "Nature", "note": "Shikara mornings and floating vegetable gardens." },
+      { "name": "Gulmarg", "city": "Gulmarg", "category": "Adventure", "note": "Gondola to Apharwat and winter skiing." },
+      { "name": "Pahalgam", "city": "Pahalgam", "category": "Nature", "note": "Lidder valley meadows and the Betaab valley." },
+      { "name": "Sonamarg", "city": "Sonamarg", "category": "Nature", "note": "Glacier views on the road to Ladakh." },
+      { "name": "Shankaracharya Temple", "city": "Srinagar", "category": "Spiritual", "note": "Hilltop temple with a sweeping lake view." }
+    ]
+  },
+  {
+    "id": "jharkhand",
+    "iso": "IN-JH",
+    "name": "Jharkhand",
+    "type": "State",
+    "region": "East",
+    "capital": "Ranchi",
+    "hub": { "name": "Ranchi", "lat": 23.3441, "lng": 85.3096 },
+    "bestTime": "October – March",
+    "summary": "Forests, waterfalls and quiet hill lookouts off the tourist trail.",
+    "destinations": [],
+    "places": [
+      { "name": "Betla National Park", "city": "Latehar", "category": "Nature", "note": "Sal forest, elephants and old forts." },
+      { "name": "Dassam Falls", "city": "Ranchi", "category": "Nature", "note": "Ten-stream waterfall on the Kanchi river." },
+      { "name": "Deori Temple", "city": "Ranchi", "category": "Spiritual", "note": "16th-century temple beside a reservoir." },
+      { "name": "Netarhat", "city": "Latehar", "category": "Viewpoint", "note": "Sunset point and pine ridges, the 'Queen of Chotanagpur'." },
+      { "name": "Ranchi Lake", "city": "Ranchi", "category": "Nature", "note": "City lake ringed by handicraft markets." }
+    ]
+  },
+  {
+    "id": "karnataka",
+    "iso": "IN-KA",
+    "name": "Karnataka",
+    "type": "State",
+    "region": "South",
+    "capital": "Bengaluru",
+    "hub": { "name": "Hampi", "lat": 15.335, "lng": 76.46 },
+    "bestTime": "October – March",
+    "summary": "Vijayanagara ruins, coffee hills, palace cities and undeveloped coast.",
+    "destinations": ["hampi"],
+    "places": [
+      { "name": "Hampi", "city": "Hampi", "category": "History", "note": "Boulder fields, temple complexes and coracle rides." },
+      { "name": "Mysore Palace", "city": "Mysuru", "category": "History", "note": "Sunday-night illumination and the Dasara festival." },
+      { "name": "Coorg", "city": "Madikeri", "category": "Nature", "note": "Coffee estates, Abbey Falls and misty mornings." },
+      { "name": "Badami & Aihole", "city": "Bagalkot", "category": "History", "note": "Rock-cut caves and the roots of temple architecture." },
+      { "name": "Gokarna", "city": "Gokarna", "category": "Beach", "note": "Temple town with cliff paths between beaches." }
+    ]
+  },
+  {
+    "id": "kerala",
+    "iso": "IN-KL",
+    "name": "Kerala",
+    "type": "State",
+    "region": "South",
+    "capital": "Thiruvananthapuram",
+    "hub": { "name": "Kochi", "lat": 9.9312, "lng": 76.2673 },
+    "bestTime": "September – March",
+    "summary": "Backwaters, tea hills, Ayurveda and a coast that slows you down.",
+    "destinations": ["munnar"],
+    "places": [
+      { "name": "Alleppey backwaters", "city": "Alappuzha", "category": "Nature", "note": "Houseboat nights through paddy fields and palms." },
+      { "name": "Munnar", "city": "Munnar", "category": "Nature", "note": "Tea estates, viewpoints and Eravikulam park." },
+      { "name": "Fort Kochi", "city": "Kochi", "category": "History", "note": "Chinese fishing nets and Dutch-Portuguese lanes." },
+      { "name": "Wayanad", "city": "Wayanad", "category": "Nature", "note": "Edakkal caves, waterfalls and Chembra peak." },
+      { "name": "Varkala", "city": "Varkala", "category": "Beach", "note": "Cliff beach with a temple at the edge." }
+    ]
+  },
+  {
+    "id": "ladakh",
+    "iso": "IN-LA",
+    "name": "Ladakh",
+    "type": "Union Territory",
+    "region": "North",
+    "capital": "Leh",
+    "hub": { "name": "Leh", "lat": 34.1526, "lng": 77.5771 },
+    "bestTime": "June – September",
+    "summary": "High passes, turquoise lakes and monasteries above the treeline.",
+    "destinations": ["leh"],
+    "places": [
+      { "name": "Pangong Tso", "city": "Pangong", "category": "Nature", "note": "Colour-shifting lake; permits and acclimatisation needed." },
+      { "name": "Nubra Valley", "city": "Nubra", "category": "Nature", "note": "Diskit monastery, cold desert and Hunder dunes." },
+      { "name": "Thiksey Monastery", "city": "Thiksey", "category": "Spiritual", "note": "Morning prayers and valley views from the roof." },
+      { "name": "Khardung La", "city": "Leh–Nubra road", "category": "Adventure", "note": "One of the world's highest motorable passes." },
+      { "name": "Leh Palace & Shanti Stupa", "city": "Leh", "category": "History", "note": "Old-town lanes and sunset over the Zanskar range." }
+    ]
+  },
+  {
+    "id": "lakshadweep",
+    "iso": "IN-LD",
+    "name": "Lakshadweep",
+    "type": "Union Territory",
+    "region": "South",
+    "capital": "Kavaratti",
+    "hub": { "name": "Kavaratti", "lat": 10.5669, "lng": 72.642 },
+    "bestTime": "October – May",
+    "summary": "Coral atolls, lagoon blue and permit-only island time.",
+    "destinations": [],
+    "places": [
+      { "name": "Agatti Lagoon", "city": "Agatti", "category": "Beach", "note": "Turquoise shallows and coral gardens." },
+      { "name": "Bangaram Atoll", "city": "Bangaram", "category": "Beach", "note": "Uninhabited atoll with permit-only stays." },
+      { "name": "Kavaratti", "city": "Kavaratti", "category": "Beach", "note": "Capital island with a coral-stone mosque." },
+      { "name": "Minicoy", "city": "Minicoy", "category": "Beach", "note": "Lighthouse and Maldivian-influenced culture." }
+    ]
+  },
+  {
+    "id": "madhya-pradesh",
+    "iso": "IN-MP",
+    "name": "Madhya Pradesh",
+    "type": "State",
+    "region": "Central",
+    "capital": "Bhopal",
+    "hub": { "name": "Bhopal", "lat": 23.2599, "lng": 77.4126 },
+    "bestTime": "October – March",
+    "summary": "Tiger reserves, temple carvings and the heart of the subcontinent.",
+    "destinations": [],
+    "places": [
+      { "name": "Khajuraho", "city": "Khajuraho", "category": "History", "note": "Chandela temples and the evening light show." },
+      { "name": "Bandhavgarh", "city": "Umaria", "category": "Nature", "note": "High tiger density in sal forest." },
+      { "name": "Sanchi Stupa", "city": "Sanchi", "category": "History", "note": "Ashokan stupa and carved gateways." },
+      { "name": "Gwalior Fort", "city": "Gwalior", "category": "History", "note": "Hill fort, Sas-Bahu temples and a palace museum." },
+      { "name": "Pachmarhi", "city": "Pachmarhi", "category": "Nature", "note": "Satpura hill station with waterfalls and caves." }
+    ]
+  },
+  {
+    "id": "maharashtra",
+    "iso": "IN-MH",
+    "name": "Maharashtra",
+    "type": "State",
+    "region": "West",
+    "capital": "Mumbai",
+    "hub": { "name": "Mumbai", "lat": 19.076, "lng": 72.8777 },
+    "bestTime": "November – February",
+    "summary": "Rock-cut caves, a restless megacity and the Western Ghats in monsoon.",
+    "destinations": [],
+    "places": [
+      { "name": "Ajanta & Ellora", "city": "Aurangabad", "category": "History", "note": "Rock-cut Buddhist, Hindu and Jain caves." },
+      { "name": "Gateway of India", "city": "Mumbai", "category": "History", "note": "Colaba waterfront and ferries to Elephanta." },
+      { "name": "Marine Drive", "city": "Mumbai", "category": "Viewpoint", "note": "The Queen's Necklace curve after dark." },
+      { "name": "Lonavala", "city": "Lonavala", "category": "Nature", "note": "Monsoon waterfalls, forts and chikki." },
+      { "name": "Tadoba", "city": "Chandrapur", "category": "Nature", "note": "Tigers in teak forest, best in summer." }
+    ]
+  },
+  {
+    "id": "manipur",
+    "iso": "IN-MN",
+    "name": "Manipur",
+    "type": "State",
+    "region": "Northeast",
+    "capital": "Imphal",
+    "hub": { "name": "Imphal", "lat": 24.817, "lng": 93.9368 },
+    "bestTime": "October – April",
+    "summary": "Floating lakes, women-run markets and green hills few travellers see.",
+    "destinations": [],
+    "places": [
+      { "name": "Loktak Lake", "city": "Moirang", "category": "Nature", "note": "Floating phumdis and Keibul Lamjao park." },
+      { "name": "Kangla Fort", "city": "Imphal", "category": "History", "note": "Royal palace grounds and a well-curated museum." },
+      { "name": "Ima Keithel", "city": "Imphal", "category": "Shopping", "note": "A huge market run entirely by women." },
+      { "name": "Shirui Hills", "city": "Ukhrul", "category": "Nature", "note": "The Shirui lily blooms in May and June." },
+      { "name": "Tharon Cave", "city": "Tamenglong", "category": "Adventure", "note": "Limestone cave with guided walks." }
+    ]
+  },
+  {
+    "id": "meghalaya",
+    "iso": "IN-ML",
+    "name": "Meghalaya",
+    "type": "State",
+    "region": "Northeast",
+    "capital": "Shillong",
+    "hub": { "name": "Shillong", "lat": 25.5788, "lng": 91.8933 },
+    "bestTime": "October – April",
+    "summary": "Living root bridges, crystal rivers and the wettest hills in India.",
+    "destinations": [],
+    "places": [
+      { "name": "Living root bridges", "city": "Cherrapunji", "category": "Nature", "note": "Ficus bridges grown across Khasi streams." },
+      { "name": "Mawlynnong", "city": "Mawlynnong", "category": "Nature", "note": "Spotless village with a bamboo sky walk." },
+      { "name": "Elephant Falls", "city": "Shillong", "category": "Nature", "note": "Three-tiered falls a short drive from town." },
+      { "name": "Dawki", "city": "Dawki", "category": "Nature", "note": "Boat rides on the transparent Umngot river." },
+      { "name": "Laitlum Canyons", "city": "Shillong", "category": "Viewpoint", "note": "Grassy canyon rim, best at sunrise." }
+    ]
+  },
+  {
+    "id": "mizoram",
+    "iso": "IN-MZ",
+    "name": "Mizoram",
+    "type": "State",
+    "region": "Northeast",
+    "capital": "Aizawl",
+    "hub": { "name": "Aizawl", "lat": 23.7307, "lng": 92.7173 },
+    "bestTime": "October – March",
+    "summary": "Bamboo ridges, Mizo villages and views that roll into Myanmar.",
+    "destinations": [],
+    "places": [
+      { "name": "Reiek Tlang", "city": "Aizawl", "category": "Nature", "note": "Ridge walk with a reconstructed Mizo village." },
+      { "name": "Vantawng Falls", "city": "Thenzawl", "category": "Nature", "note": "A tall waterfall hidden in bamboo forest." },
+      { "name": "Durtlang Hills", "city": "Aizawl", "category": "Viewpoint", "note": "City lights spilling across the valley." },
+      { "name": "Phawngpui", "city": "Lawngtlai", "category": "Nature", "note": "The Blue Mountain, highest in Mizoram; permits needed." },
+      { "name": "Aizawl bazaar", "city": "Aizawl", "category": "Shopping", "note": "Handloom, bamboo craft and local produce." }
+    ]
+  },
+  {
+    "id": "nagaland",
+    "iso": "IN-NL",
+    "name": "Nagaland",
+    "type": "State",
+    "region": "Northeast",
+    "capital": "Kohima",
+    "hub": { "name": "Kohima", "lat": 25.6751, "lng": 94.1086 },
+    "bestTime": "October – April",
+    "summary": "Hornbill festival, hill-top villages and ridge treks in the far east.",
+    "destinations": [],
+    "places": [
+      { "name": "Kohima War Cemetery", "city": "Kohima", "category": "History", "note": "A quiet garden cemetery on Garrison Hill." },
+      { "name": "Kisama Heritage Village", "city": "Kohima", "category": "History", "note": "Home of the Hornbill Festival every December." },
+      { "name": "Dzükou Valley", "city": "Viswema", "category": "Nature", "note": "Trek through dwarf bamboo to a hidden valley." },
+      { "name": "Mokokchung", "city": "Mokokchung", "category": "Nature", "note": "Ao villages and terraced hillsides." },
+      { "name": "Japfu Peak", "city": "Kohima", "category": "Adventure", "note": "Second-highest peak, famous for rhododendrons." }
+    ]
+  },
+  {
+    "id": "odisha",
+    "iso": "IN-OR",
+    "name": "Odisha",
+    "type": "State",
+    "region": "East",
+    "capital": "Bhubaneswar",
+    "hub": { "name": "Bhubaneswar", "lat": 20.2961, "lng": 85.8245 },
+    "bestTime": "October – March",
+    "summary": "Temple architecture, lagoon dolphins and one of India's great craft villages.",
+    "destinations": [],
+    "places": [
+      { "name": "Konark Sun Temple", "city": "Konark", "category": "History", "note": "A stone chariot carved beside the sea." },
+      { "name": "Jagannath Temple", "city": "Puri", "category": "Spiritual", "note": "Rath Yatra and a long beach nearby." },
+      { "name": "Chilika Lake", "city": "Satapada", "category": "Nature", "note": "Dolphin sightings and lagoon islands." },
+      { "name": "Raghurajpur", "city": "Puri", "category": "Shopping", "note": "Pattachitra artists' village, every house a studio." },
+      { "name": "Simlipal", "city": "Baripada", "category": "Nature", "note": "Sal forest, orchids and the Barehipani falls." }
+    ]
+  },
+  {
+    "id": "puducherry",
+    "iso": "IN-PY",
+    "name": "Puducherry",
+    "type": "Union Territory",
+    "region": "South",
+    "capital": "Puducherry",
+    "hub": { "name": "Puducherry", "lat": 11.9416, "lng": 79.8083 },
+    "bestTime": "November – February",
+    "summary": "French-quarter streets, ashram calm and beach cafes on the Coromandel coast.",
+    "destinations": [],
+    "places": [
+      { "name": "Promenade Beach", "city": "Puducherry", "category": "Beach", "note": "An evening walk past the French quarter." },
+      { "name": "Auroville", "city": "Auroville", "category": "Spiritual", "note": "Matrimandir and an experimental township." },
+      { "name": "Paradise Beach", "city": "Puducherry", "category": "Beach", "note": "A short ferry and a shallow lagoon." },
+      { "name": "Sri Aurobindo Ashram", "city": "Puducherry", "category": "Spiritual", "note": "A quiet courtyard and library in the old town." },
+      { "name": "Serenity Beach", "city": "Kottakuppam", "category": "Beach", "note": "Surf lessons at dawn and a low-key cafe scene." }
+    ]
+  },
+  {
+    "id": "punjab",
+    "iso": "IN-PB",
+    "name": "Punjab",
+    "type": "State",
+    "region": "North",
+    "capital": "Chandigarh",
+    "hub": { "name": "Amritsar", "lat": 31.634, "lng": 74.8723 },
+    "bestTime": "October – March",
+    "summary": "The Golden Temple, border ceremony and a food culture built on ghee.",
+    "destinations": [],
+    "places": [
+      { "name": "Golden Temple", "city": "Amritsar", "category": "Spiritual", "note": "Langar, kirtan and the pool at first light." },
+      { "name": "Wagah border", "city": "Attari", "category": "History", "note": "The evening beating-retreat ceremony." },
+      { "name": "Jallianwala Bagh", "city": "Amritsar", "category": "History", "note": "Memorial garden and a moving museum." },
+      { "name": "Anandpur Sahib", "city": "Anandpur Sahib", "category": "Spiritual", "note": "Sikh heritage sites and the hill fort." },
+      { "name": "Patiala palaces", "city": "Patiala", "category": "History", "note": "Qila Mubarak and the Sheesh Mahal." }
+    ]
+  },
+  {
+    "id": "rajasthan",
+    "iso": "IN-RJ",
+    "name": "Rajasthan",
+    "type": "State",
+    "region": "West",
+    "capital": "Jaipur",
+    "hub": { "name": "Jaipur", "lat": 26.9124, "lng": 75.7873 },
+    "bestTime": "October – March",
+    "summary": "Forts, palace cities and desert nights, all within a long-weekend radius of each other.",
+    "destinations": ["jaipur", "udaipur"],
+    "places": [
+      { "name": "Amber Fort", "city": "Jaipur", "category": "History", "note": "Mirror halls and ramparts above Maota Lake." },
+      { "name": "Udaipur lakes", "city": "Udaipur", "category": "Nature", "note": "Pichola boat rides and palace views." },
+      { "name": "Jaisalmer Fort", "city": "Jaisalmer", "category": "History", "note": "A living fort with desert safaris outside." },
+      { "name": "Mehrangarh", "city": "Jodhpur", "category": "History", "note": "Blue-city views from the ramparts." },
+      { "name": "Ranthambore", "city": "Sawai Madhopur", "category": "Nature", "note": "Tigers in dry deciduous forest." }
+    ]
+  },
+  {
+    "id": "sikkim",
+    "iso": "IN-SK",
+    "name": "Sikkim",
+    "type": "State",
+    "region": "East",
+    "capital": "Gangtok",
+    "hub": { "name": "Gangtok", "lat": 27.3389, "lng": 88.6065 },
+    "bestTime": "March – May & October – December",
+    "summary": "Glacial lakes, rhododendron valleys and Kanchenjunga at the end of the street.",
+    "destinations": [],
+    "places": [
+      { "name": "Tsomgo Lake", "city": "Gangtok", "category": "Nature", "note": "A glacial lake on the Nathu La road." },
+      { "name": "Rumtek Monastery", "city": "Gangtok", "category": "Spiritual", "note": "The Karma Kagyu seat in the hills." },
+      { "name": "Yumthang Valley", "city": "Lachung", "category": "Nature", "note": "Rhododendrons and hot springs in spring." },
+      { "name": "Gurudongmar Lake", "city": "North Sikkim", "category": "Nature", "note": "A high sacred lake; permits required." },
+      { "name": "Pelling", "city": "Pelling", "category": "Nature", "note": "Kanchenjunga views and suspension bridges." }
+    ]
+  },
+  {
+    "id": "tamil-nadu",
+    "iso": "IN-TN",
+    "name": "Tamil Nadu",
+    "type": "State",
+    "region": "South",
+    "capital": "Chennai",
+    "hub": { "name": "Madurai", "lat": 9.9252, "lng": 78.1198 },
+    "bestTime": "November – February",
+    "summary": "Towering gopurams, hill-station tea gardens and a long Coromandel coast.",
+    "destinations": [],
+    "places": [
+      { "name": "Meenakshi Temple", "city": "Madurai", "category": "Spiritual", "note": "Thousand-pillar hall and the night ceremony." },
+      { "name": "Mahabalipuram", "city": "Mahabalipuram", "category": "History", "note": "Shore temple and monolithic stone chariots." },
+      { "name": "Ooty", "city": "Ooty", "category": "Nature", "note": "Nilgiri tea gardens and the toy train." },
+      { "name": "Rameswaram", "city": "Rameswaram", "category": "Spiritual", "note": "Pamban bridge and the Ramanathaswamy temple." },
+      { "name": "Kanyakumari", "city": "Kanyakumari", "category": "Viewpoint", "note": "Three seas meeting at sunrise." }
+    ]
+  },
+  {
+    "id": "telangana",
+    "iso": "IN-TG",
+    "name": "Telangana",
+    "type": "State",
+    "region": "South",
+    "capital": "Hyderabad",
+    "hub": { "name": "Hyderabad", "lat": 17.385, "lng": 78.4867 },
+    "bestTime": "November – February",
+    "summary": "Nizami monuments, biryani and a film city bigger than most towns.",
+    "destinations": [],
+    "places": [
+      { "name": "Charminar", "city": "Hyderabad", "category": "History", "note": "Old-city icon above Laad Bazaar." },
+      { "name": "Golconda Fort", "city": "Hyderabad", "category": "History", "note": "Acoustic courts and sunset walks on the walls." },
+      { "name": "Ramoji Film City", "city": "Hyderabad", "category": "Adventure", "note": "Studio tour and theme park in one day." },
+      { "name": "Warangal Fort", "city": "Warangal", "category": "History", "note": "Kakatiya gateways and temple ruins." },
+      { "name": "Nagarjuna Sagar", "city": "Nalgonda", "category": "Nature", "note": "Dam, island museum and Buddhist sites." }
+    ]
+  },
+  {
+    "id": "tripura",
+    "iso": "IN-TR",
+    "name": "Tripura",
+    "type": "State",
+    "region": "Northeast",
+    "capital": "Agartala",
+    "hub": { "name": "Agartala", "lat": 23.8315, "lng": 91.2868 },
+    "bestTime": "October – March",
+    "summary": "Royal palaces, lake pavilions and rock-cut art in a green border state.",
+    "destinations": [],
+    "places": [
+      { "name": "Ujjayanta Palace", "city": "Agartala", "category": "History", "note": "Royal palace turned state museum." },
+      { "name": "Neermahal", "city": "Melaghar", "category": "History", "note": "A lake palace reached by boat." },
+      { "name": "Unakoti", "city": "Kailashahar", "category": "History", "note": "Rock-cut Shaiva reliefs hidden in forest." },
+      { "name": "Sepahijala", "city": "Agartala", "category": "Nature", "note": "Wildlife sanctuary and orchid house." },
+      { "name": "Chabimura", "city": "Amarpur", "category": "History", "note": "River-side rock carvings on the Gomati." }
+    ]
+  },
+  {
+    "id": "uttar-pradesh",
+    "iso": "IN-UP",
+    "name": "Uttar Pradesh",
+    "type": "State",
+    "region": "Central",
+    "capital": "Lucknow",
+    "hub": { "name": "Varanasi", "lat": 25.3176, "lng": 82.9739 },
+    "bestTime": "October – March",
+    "summary": "The Taj, the Ganga ghats and Awadhi food in India's most layered state.",
+    "destinations": ["varanasi"],
+    "places": [
+      { "name": "Taj Mahal", "city": "Agra", "category": "History", "note": "The marble mausoleum at sunrise." },
+      { "name": "Varanasi ghats", "city": "Varanasi", "category": "Spiritual", "note": "Boat ride at dawn and the Ganga Aarti at dusk." },
+      { "name": "Fatehpur Sikri", "city": "Agra", "category": "History", "note": "A Mughal capital abandoned after 14 years." },
+      { "name": "Lucknow", "city": "Lucknow", "category": "Food", "note": "Awadhi kebabs and the Bara Imambara." },
+      { "name": "Sarnath", "city": "Varanasi", "category": "History", "note": "The Buddha's first sermon and the Dhamek stupa." }
+    ]
+  },
+  {
+    "id": "uttarakhand",
+    "iso": "IN-UT",
+    "name": "Uttarakhand",
+    "type": "State",
+    "region": "North",
+    "capital": "Dehradun",
+    "hub": { "name": "Rishikesh", "lat": 30.0869, "lng": 78.2676 },
+    "bestTime": "March – June & September – November",
+    "summary": "Ganga rapids, Himalayan shrines and forest walks below snow peaks.",
+    "destinations": [],
+    "places": [
+      { "name": "Rishikesh", "city": "Rishikesh", "category": "Adventure", "note": "Rafting, yoga and the evening Ganga aarti." },
+      { "name": "Kedarnath", "city": "Kedarnath", "category": "Spiritual", "note": "A Char Dham shrine reached by trek or helicopter." },
+      { "name": "Valley of Flowers", "city": "Govindghat", "category": "Nature", "note": "Monsoon wildflowers, best July to September." },
+      { "name": "Nainital", "city": "Nainital", "category": "Nature", "note": "A lake town with a snow viewpoint." },
+      { "name": "Jim Corbett", "city": "Ramnagar", "category": "Nature", "note": "Tiger reserve along the Ramganga." }
+    ]
+  },
+  {
+    "id": "west-bengal",
+    "iso": "IN-WB",
+    "name": "West Bengal",
+    "type": "State",
+    "region": "East",
+    "capital": "Kolkata",
+    "hub": { "name": "Kolkata", "lat": 22.5726, "lng": 88.3639 },
+    "bestTime": "October – March",
+    "summary": "Darjeeling tea, Sundarbans mangroves and a city that argues about everything.",
+    "destinations": [],
+    "places": [
+      { "name": "Darjeeling", "city": "Darjeeling", "category": "Nature", "note": "Toy train, tea estates and Kanchenjunga sunrise." },
+      { "name": "Sundarbans", "city": "Sundarbans", "category": "Nature", "note": "Mangrove delta and Royal Bengal tigers." },
+      { "name": "Victoria Memorial", "city": "Kolkata", "category": "History", "note": "Marble museum and gardens in the city centre." },
+      { "name": "Kalimpong", "city": "Kalimpong", "category": "Nature", "note": "Monasteries and orchid nurseries above the Teesta." },
+      { "name": "Shantiniketan", "city": "Bolpur", "category": "History", "note": "Tagore's university town and open-air classes." }
+    ]
+  },
+  {
+    "id": "andaman-and-nicobar",
+    "iso": "IN-AN",
+    "name": "Andaman and Nicobar Islands",
+    "type": "Union Territory",
+    "region": "South",
+    "capital": "Port Blair",
+    "hub": { "name": "Port Blair", "lat": 11.6234, "lng": 92.7265 },
+    "bestTime": "October – May",
+    "summary": "White-sand islands, coral reefs and a prison that shaped the freedom struggle.",
+    "destinations": [],
+    "places": [
+      { "name": "Radhanagar Beach", "city": "Havelock", "category": "Beach", "note": "White sand and one of the best sunsets in India." },
+      { "name": "Cellular Jail", "city": "Port Blair", "category": "History", "note": "Freedom-struggle prison with a nightly light show." },
+      { "name": "Neil Island", "city": "Neil", "category": "Beach", "note": "Bharatpur beach and the natural rock bridge." },
+      { "name": "Ross Island", "city": "Port Blair", "category": "History", "note": "British ruins, deer and peacocks." },
+      { "name": "Havelock scuba", "city": "Havelock", "category": "Adventure", "note": "Coral sites for first-timers and experienced divers." }
+    ]
+  }
+]

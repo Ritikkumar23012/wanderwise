@@ -1,0 +1,22 @@
+[
+  { "id": "delhi", "name": "Delhi", "state": "Delhi", "coords": { "lat": 28.6139, "lng": 77.209 } },
+  { "id": "mumbai", "name": "Mumbai", "state": "Maharashtra", "coords": { "lat": 19.076, "lng": 72.8777 } },
+  { "id": "bengaluru", "name": "Bengaluru", "state": "Karnataka", "coords": { "lat": 12.9716, "lng": 77.5946 } },
+  { "id": "chennai", "name": "Chennai", "state": "Tamil Nadu", "coords": { "lat": 13.0827, "lng": 80.2707 } },
+  { "id": "kolkata", "name": "Kolkata", "state": "West Bengal", "coords": { "lat": 22.5726, "lng": 88.3639 } },
+  { "id": "hyderabad", "name": "Hyderabad", "state": "Telangana", "coords": { "lat": 17.385, "lng": 78.4867 } },
+  { "id": "pune", "name": "Pune", "state": "Maharashtra", "coords": { "lat": 18.5204, "lng": 73.8567 } },
+  { "id": "ahmedabad", "name": "Ahmedabad", "state": "Gujarat", "coords": { "lat": 23.0225, "lng": 72.5714 } },
+  { "id": "raipur", "name": "Raipur", "state": "Chhattisgarh", "coords": { "lat": 21.2514, "lng": 81.6296 } },
+  { "id": "lucknow", "name": "Lucknow", "state": "Uttar Pradesh", "coords": { "lat": 26.8467, "lng": 80.9462 } },
+  { "id": "chandigarh", "name": "Chandigarh", "state": "Chandigarh", "coords": { "lat": 30.7333, "lng": 76.7794 } },
+  { "id": "varanasi", "name": "Varanasi", "state": "Uttar Pradesh", "coords": { "lat": 25.3176, "lng": 82.9739 } },
+  { "id": "kochi", "name": "Kochi", "state": "Kerala", "coords": { "lat": 9.9312, "lng": 76.2673 } },
+  { "id": "bhopal", "name": "Bhopal", "state": "Madhya Pradesh", "coords": { "lat": 23.2599, "lng": 77.4126 } },
+  { "id": "nagpur", "name": "Nagpur", "state": "Maharashtra", "coords": { "lat": 21.1458, "lng": 79.0882 } },
+  { "id": "surat", "name": "Surat", "state": "Gujarat", "coords": { "lat": 21.1702, "lng": 72.8311 } },
+  { "id": "indore", "name": "Indore", "state": "Madhya Pradesh", "coords": { "lat": 22.7196, "lng": 75.8577 } },
+  { "id": "patna", "name": "Patna", "state": "Bihar", "coords": { "lat": 25.5941, "lng": 85.1376 } },
+  { "id": "guwahati", "name": "Guwahati", "state": "Assam", "coords": { "lat": 26.1445, "lng": 91.7362 } },
+  { "id": "trivandrum", "name": "Thiruvananthapuram", "state": "Kerala", "coords": { "lat": 8.5241, "lng": 76.9366 } }
+]
