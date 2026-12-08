@@ -1,4 +1,4 @@
-import 'dotenv/config';
+﻿import 'dotenv/config';
 import express, { type NextFunction, type Request, type Response } from 'express';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -13,7 +13,7 @@ import { buildLiveDestination } from './services/destination';
 import { buildLivePhotos } from './services/photos';
 import { buildLivePlaces } from './services/places';
 
-const app = express();
+export const app = express();
 app.disable('x-powered-by');
 app.set('trust proxy', 1);
 app.use(express.json({ limit: '64kb' }));
@@ -40,7 +40,7 @@ function rateLimit(req: Request, res: Response, next: NextFunction) {
   if (bucket.count > config.requestLimit) {
     res.setHeader('Retry-After', String(Math.ceil((bucket.reset - now) / 1000)));
     res.status(429).json({
-      error: 'Too many requests. Live data is cached, so try again in a minute.',
+      error: 'Too many live-planning requests. Please wait a moment and try again.',
       code: 'RATE_LIMITED',
     });
     return;
@@ -48,19 +48,29 @@ function rateLimit(req: Request, res: Response, next: NextFunction) {
   next();
 }
 
-app.use('/api', rateLimit);
+function parseCoordinate(value: unknown, min: number, max: number): number | null {
+  const n = typeof value === 'number' ? value : typeof value === 'string' ? Number(value) : NaN;
+  if (!Number.isFinite(n) || n < min || n > max) return null;
+  return n;
+}
+
+function isAbort(error: unknown): boolean {
+  return error instanceof Error && (error.name === 'AbortError' || /aborted/i.test(error.message));
+}
+
+function stamp(res: Response, status: 'live' | 'cache' | 'estimated' | 'fallback' = 'live') {
+  res.setHeader('Cache-Control', 'public, max-age=120, stale-while-revalidate=900');
+  res.setHeader('x-wanderwise-data', status);
+}
+
 app.use((req, res, next) => {
-  res.setHeader('X-Content-Type-Options', 'nosniff');
-  res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
-  res.setHeader('X-Frame-Options', 'SAMEORIGIN');
-  res.setHeader('Permissions-Policy', 'geolocation=(self)');
   const origin = req.headers.origin;
   if (origin && config.allowedOrigins.includes(origin)) {
     res.setHeader('Access-Control-Allow-Origin', origin);
     res.setHeader('Vary', 'Origin');
-    res.setHeader('Access-Control-Allow-Methods', 'GET,OPTIONS');
-    res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
   }
+  res.setHeader('Access-Control-Allow-Methods', 'GET,POST,OPTIONS');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type');
   if (req.method === 'OPTIONS') {
     res.status(204).end();
     return;
@@ -68,74 +78,8 @@ app.use((req, res, next) => {
   next();
 });
 
-function badRequest(res: Response, message: string) {
-  res.status(400).json({ error: message, code: 'BAD_REQUEST' });
-}
-
-function numberParam(
-  req: Request,
-  res: Response,
-  name: string,
-  options: { min?: number; max?: number; fallback?: number } = {},
-): number | null {
-  const raw = req.query[name];
-  if (raw === undefined || raw === '') {
-    if (options.fallback !== undefined) return options.fallback;
-    badRequest(res, `Missing "${name}" parameter.`);
-    return null;
-  }
-  const value = Number(raw);
-  if (!Number.isFinite(value)) {
-    badRequest(res, `"${name}" must be a number.`);
-    return null;
-  }
-  if (options.min !== undefined && value < options.min) {
-    badRequest(res, `"${name}" must be at least ${options.min}.`);
-    return null;
-  }
-  if (options.max !== undefined && value > options.max) {
-    badRequest(res, `"${name}" must be at most ${options.max}.`);
-    return null;
-  }
-  return value;
-}
-
-function coords(req: Request, res: Response): { lat: number; lng: number } | null {
-  const lat = numberParam(req, res, 'lat', { min: -90, max: 90 });
-  const lng = numberParam(req, res, 'lng', { min: -180, max: 180 });
-  if (lat === null || lng === null) return null;
-  return { lat, lng };
-}
-
-function optionalName(req: Request): string | undefined {
-  const raw = req.query.name;
-  if (typeof raw !== 'string') return undefined;
-  const value = raw.trim().slice(0, 120);
-  return value || undefined;
-}
-
-function cacheHeaders(res: Response, seconds = 300) {
-  res.setHeader('Cache-Control', `public, max-age=${seconds}, stale-while-revalidate=${seconds * 3}`);
-}
-
-function isAbort(error: unknown): boolean {
-  return error instanceof DOMException && error.name === 'AbortError';
-}
-
-/**
- * Abort provider work only when the client really disconnects. Using
- * `req.on('close')` would fire as soon as the request body is read (Node 16+)
- * and cancel every upstream call before it finishes.
- */
-function requestAbort(res: Response): AbortController {
-  const controller = new AbortController();
-  res.on('close', () => {
-    if (!res.writableEnded) controller.abort();
-  });
-  return controller;
-}
-
 app.get('/api/health', (_req, res) => {
+  stamp(res, 'live');
   res.json({
     ok: true,
     service: 'wanderwise-live-api',
@@ -153,123 +97,127 @@ app.get('/api/health', (_req, res) => {
   });
 });
 
-app.get('/api/search', async (req, res, next) => {
-  const query = typeof req.query.q === 'string' ? req.query.q.trim() : '';
-  if (query.length < 2) return badRequest(res, 'Search for at least two characters.');
-  const limit = numberParam(req, res, 'limit', { min: 1, max: 10, fallback: 6 });
-  if (limit === null) return;
-  const controller = requestAbort(res);
+app.get('/api/geocode/search', rateLimit, async (req, res, next) => {
   try {
-    const results = await searchPlaces(query, limit, controller.signal);
-    cacheHeaders(res, 600);
-    res.json({ results, attribution: ATTRIBUTION });
+    const q = typeof req.query.q === 'string' ? req.query.q.trim() : '';
+    const limit = Math.min(8, Math.max(1, Number(req.query.limit ?? 6) || 6));
+    if (q.length < 2) {
+      res.json({ results: [], query: q });
+      return;
+    }
+    const results = await searchPlaces(q, limit);
+    stamp(res, 'live');
+    res.json({ results, query: q, status: 'live', attribution: ATTRIBUTION });
   } catch (error) {
     next(error);
   }
 });
 
-app.get('/api/reverse', async (req, res, next) => {
-  const point = coords(req, res);
-  if (!point) return;
-  const controller = requestAbort(res);
+app.get('/api/geocode/reverse', rateLimit, async (req, res, next) => {
   try {
-    const place = await reversePlace(point.lat, point.lng, controller.signal);
-    cacheHeaders(res, 3600);
-    res.json({ place, attribution: ATTRIBUTION });
+    const lat = parseCoordinate(req.query.lat, -90, 90);
+    const lng = parseCoordinate(req.query.lng, -180, 180);
+    if (lat === null || lng === null) {
+      res.status(400).json({ error: 'lat and lng are required.', code: 'BAD_COORDINATES' });
+      return;
+    }
+    const result = await reversePlace(lat, lng);
+    stamp(res, 'live');
+    res.json({ result, status: 'live', attribution: ATTRIBUTION });
   } catch (error) {
     next(error);
   }
 });
 
-app.get('/api/destination', async (req, res, next) => {
-  const point = coords(req, res);
-  if (!point) return;
-  const controller = requestAbort(res);
+app.get('/api/destination', rateLimit, async (req, res, next) => {
   try {
-    const payload = await buildLiveDestination({
-      ...point,
-      name: optionalName(req),
-      signal: controller.signal,
-    });
-    cacheHeaders(res, 900);
-    res.json(payload);
+    const lat = parseCoordinate(req.query.lat, -90, 90);
+    const lng = parseCoordinate(req.query.lng, -180, 180);
+    if (lat === null || lng === null) {
+      res.status(400).json({ error: 'lat and lng are required.', code: 'BAD_COORDINATES' });
+      return;
+    }
+    const placeHint = typeof req.query.place === 'string' ? req.query.place : undefined;
+    const { destination, meta } = await buildLiveDestination({ lat, lng, name: placeHint });
+    const status = meta.source ?? 'live';
+    stamp(res, status);
+    res.json({ destination, status, attribution: ATTRIBUTION });
   } catch (error) {
     next(error);
   }
 });
 
-app.get('/api/places', async (req, res, next) => {
-  const point = coords(req, res);
-  if (!point) return;
-  const name = optionalName(req) ?? 'Pinned destination';
-  const destination = {
-    id: `lookup-${point.lat.toFixed(2)}-${point.lng.toFixed(2)}`,
-    name,
-    coords: point,
-  } as Parameters<typeof buildLivePlaces>[0]['destination'];
-  const controller = requestAbort(res);
+app.get('/api/places', rateLimit, async (req, res, next) => {
   try {
-    const payload = await buildLivePlaces({ destination, signal: controller.signal });
-    cacheHeaders(res, 900);
-    res.json(payload);
+    const lat = parseCoordinate(req.query.lat, -90, 90);
+    const lng = parseCoordinate(req.query.lng, -180, 180);
+    const name = typeof req.query.name === 'string' ? req.query.name.trim() : '';
+    if (lat === null || lng === null || !name) {
+      res.status(400).json({ error: 'lat, lng and name are required.', code: 'BAD_REQUEST' });
+      return;
+    }
+    const { destination } = await buildLiveDestination({ lat, lng, name });
+    const result = await buildLivePlaces({ destination });
+    const status = result.meta.source ?? 'live';
+    stamp(res, status);
+    res.json({ places: result.places, status, attribution: ATTRIBUTION });
   } catch (error) {
     next(error);
   }
 });
 
-app.get('/api/photos', async (req, res, next) => {
-  const point = coords(req, res);
-  if (!point) return;
-  const name = optionalName(req) ?? 'Pinned destination';
-  const destination = {
-    id: `lookup-${point.lat.toFixed(2)}-${point.lng.toFixed(2)}`,
-    name,
-    coords: point,
-  } as Parameters<typeof buildLivePhotos>[0]['destination'];
-  const controller = requestAbort(res);
+app.get('/api/photos', rateLimit, async (req, res, next) => {
   try {
-    const payload = await buildLivePhotos({ destination, signal: controller.signal });
-    cacheHeaders(res, 900);
-    res.json(payload);
+    const lat = parseCoordinate(req.query.lat, -90, 90);
+    const lng = parseCoordinate(req.query.lng, -180, 180);
+    const name = typeof req.query.name === 'string' ? req.query.name.trim() : '';
+    if (lat === null || lng === null || !name) {
+      res.status(400).json({ error: 'lat, lng and name are required.', code: 'BAD_REQUEST' });
+      return;
+    }
+    const { destination } = await buildLiveDestination({ lat, lng, name });
+    const result = await buildLivePhotos({ destination });
+    const status = result.meta.source ?? 'live';
+    stamp(res, status);
+    res.json({ photos: result.photos, status, attribution: ATTRIBUTION });
   } catch (error) {
     next(error);
   }
 });
 
-app.get('/api/weather', async (req, res, next) => {
-  const point = coords(req, res);
-  if (!point) return;
-  const start = typeof req.query.start === 'string' ? req.query.start : '';
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(start)) {
-    return badRequest(res, '"start" must be an ISO date (YYYY-MM-DD).');
-  }
-  const days = numberParam(req, res, 'days', { min: 1, max: 14, fallback: 3 });
-  if (days === null) return;
-  const controller = requestAbort(res);
+app.get('/api/weather', rateLimit, async (req, res, next) => {
   try {
-    const payload = await getWeather(point.lat, point.lng, start, days, controller.signal);
-    cacheHeaders(res, 1200);
-    res.json(payload);
+    const lat = parseCoordinate(req.query.lat, -90, 90);
+    const lng = parseCoordinate(req.query.lng, -180, 180);
+    const startDate = typeof req.query.startDate === 'string' ? req.query.startDate : '';
+    const days = Math.min(14, Math.max(1, Number(req.query.days ?? 5) || 5));
+    if (lat === null || lng === null || !/^\d{4}-\d{2}-\d{2}$/.test(startDate)) {
+      res.status(400).json({ error: 'lat, lng and startDate=YYYY-MM-DD are required.', code: 'BAD_REQUEST' });
+      return;
+    }
+    const result = await getWeather(lat, lng, startDate, days);
+    const status = result.meta.source ?? 'live';
+    stamp(res, status);
+    res.json({ weather: result.days, status, source: result.kind === 'forecast' ? 'open-meteo' : 'open-meteo-climate-estimate', attribution: ATTRIBUTION });
   } catch (error) {
     next(error);
   }
 });
 
-app.get('/api/route', async (req, res, next) => {
-  const fromLat = numberParam(req, res, 'fromLat', { min: -90, max: 90 });
-  const fromLng = numberParam(req, res, 'fromLng', { min: -180, max: 180 });
-  const toLat = numberParam(req, res, 'toLat', { min: -90, max: 90 });
-  const toLng = numberParam(req, res, 'toLng', { min: -180, max: 180 });
-  if (fromLat === null || fromLng === null || toLat === null || toLng === null) return;
-  const controller = requestAbort(res);
+app.get('/api/route', rateLimit, async (req, res, next) => {
   try {
-    const route = await getRoadRoute(
-      { lat: fromLat, lng: fromLng },
-      { lat: toLat, lng: toLng },
-      controller.signal,
-    );
-    cacheHeaders(res, 900);
-    res.json(route);
+    const fromLat = parseCoordinate(req.query.fromLat, -90, 90);
+    const fromLng = parseCoordinate(req.query.fromLng, -180, 180);
+    const toLat = parseCoordinate(req.query.toLat, -90, 90);
+    const toLng = parseCoordinate(req.query.toLng, -180, 180);
+    if (fromLat === null || fromLng === null || toLat === null || toLng === null) {
+      res.status(400).json({ error: 'fromLat, fromLng, toLat and toLng are required.', code: 'BAD_REQUEST' });
+      return;
+    }
+    const route = await getRoadRoute({ lat: fromLat, lng: fromLng }, { lat: toLat, lng: toLng });
+    const status = route.source ?? 'live';
+    stamp(res, status);
+    res.json({ route, status, attribution: ATTRIBUTION });
   } catch (error) {
     next(error);
   }
@@ -279,7 +227,7 @@ app.use('/api', (_req, res) => {
   res.status(404).json({ error: 'Unknown API endpoint.', code: 'NOT_FOUND' });
 });
 
-if (fs.existsSync(DIST)) {
+if (!process.env.VERCEL && fs.existsSync(DIST)) {
   app.use(
     express.static(DIST, {
       maxAge: '1h',
@@ -313,23 +261,24 @@ app.use((error: unknown, _req: Request, res: Response, _next: NextFunction) => {
   });
 });
 
-const server = app.listen(config.port, config.host, () => {
-  const live = fs.existsSync(DIST) ? ' + built frontend' : '';
-  // eslint-disable-next-line no-console
-  console.log(
-    `WanderWise live API on http://localhost:${config.port}/api${live}\n` +
-      'Sources: OpenStreetMap, Wikipedia, Wikimedia Commons, Open-Meteo, OSRM',
-  );
-});
+const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
+if (isDirectRun && !process.env.VERCEL) {
+  const server = app.listen(config.port, config.host, () => {
+    const live = fs.existsSync(DIST) ? ' + built frontend' : '';
+    // eslint-disable-next-line no-console
+    console.log(
+      `WanderWise live API on http://localhost:${config.port}/api${live}\n` +
+        'Sources: OpenStreetMap, Wikipedia, Wikimedia Commons, Open-Meteo, OSRM',
+    );
+  });
 
-function shutdown(signal: string) {
-  // eslint-disable-next-line no-console
-  console.log(`\n${signal} received, closing server.`);
-  server.close(() => process.exit(0));
-  setTimeout(() => process.exit(1), 5000).unref();
+  function shutdown(signal: string) {
+    // eslint-disable-next-line no-console
+    console.log(`\n${signal} received, closing server.`);
+    server.close(() => process.exit(0));
+    setTimeout(() => process.exit(1), 5000).unref();
+  }
+
+  process.on('SIGINT', () => shutdown('SIGINT'));
+  process.on('SIGTERM', () => shutdown('SIGTERM'));
 }
-
-process.on('SIGINT', () => shutdown('SIGINT'));
-process.on('SIGTERM', () => shutdown('SIGTERM'));
-
-export { app };

@@ -1,0 +1,15 @@
+﻿{
+  "version": 2,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/[...route].ts": {
+      "maxDuration": 30,
+      "includeFiles": "server/**"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/[...route]" },
+    { "source": "/((?!api/|assets/|favicon\\.svg|robots\\.txt).*)", "destination": "/index.html" }
+  ]
+}
